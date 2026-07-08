@@ -35,13 +35,13 @@ Aplicația este protejată de un sistem de autentificare bazat pe roluri (Admin,
 ### 1. Pagina de Autentificare
 Accesul se face pe baza credențialelor din tabelul `utilizatori`.
 
-![Autentificare](<img width="1917" height="881" alt="image" src="https://github.com/user-attachments/assets/caab2112-0c2a-463f-9afe-28e2aff3f381" />
+![Autentificare]((images/autentificare.png)
 )
 
 ### 2. Dashboard-ul Principal (Gestiune Date)
 Aici, administratorii și editorii pot efectua operații de tip CRUD (Create, Read, Update, Delete) folosind query-uri SQL parametrizate din spate. Interfața permite adăugarea, modificarea și ștergerea autorilor și a cărților.
 
-![Dashboard Principal](<img width="1919" height="897" alt="image" src="https://github.com/user-attachments/assets/ce34e86e-f12a-44a5-908b-63c397fa6b9d" />
+![Dashboard Principal](images/pagina2.PNG)
 )
 
 ### 3. Modulul de Rapoarte și Statistici
@@ -51,7 +51,7 @@ O pagină dedicată generării de rapoarte vizuale. Include grafice interactive 
 
 ---
 ### 3. Modulul de Căutare și Detalii
-<img width="1919" height="916" alt="image" src="https://github.com/user-attachments/assets/f4c5f376-5fb5-4d20-92a9-4d6f4520f775" />
+![Cautare]((images/cautare)
 
 
 ## ⚙️ Automatizări (Retool Workflows)
