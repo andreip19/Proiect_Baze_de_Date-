@@ -35,24 +35,24 @@ Aplicația este protejată de un sistem de autentificare bazat pe roluri (Admin,
 ### 1. Pagina de Autentificare
 Accesul se face pe baza credențialelor din tabelul `utilizatori`.
 
-![Autentificare]((images/autentificare.png)
-)
+![Autentificare](images/autentificare.png)
 
 ### 2. Dashboard-ul Principal (Gestiune Date)
 Aici, administratorii și editorii pot efectua operații de tip CRUD (Create, Read, Update, Delete) folosind query-uri SQL parametrizate din spate. Interfața permite adăugarea, modificarea și ștergerea autorilor și a cărților.
 
 ![Dashboard Principal](images/pagina2.PNG)
-)
 
 ### 3. Modulul de Rapoarte și Statistici
 O pagină dedicată generării de rapoarte vizuale. Include grafice interactive (Chart-uri) care afișează numărul de exemplare pe autor și evoluția titlurilor publicate pe ani. Datele pot fi exportate direct în formatele CSV și XLSX.
 
 ![Rapoarte și Grafice](images/pagina2.PNG)
 
----
-### 3. Modulul de Căutare și Detalii
-![Cautare]((images/cautare)
+### 4. Modulul de Căutare și Detalii
+Această secțiune permite utilizatorilor să caute rapid volume folosind titlul, autorul sau codul ISBN. Rezultatele pot fi filtrate cu ușurință în funcție de genul literar și disponibilitatea fizică în bibliotecă. Cărțile sunt afișate sub formă de carduri interactive, cu butoane rapide pentru vizualizarea detaliilor și copierea instantă a titlului sau a codului ISBN.
 
+![Cautare](images/cautare.png)
+
+---
 
 ## ⚙️ Automatizări (Retool Workflows)
 
@@ -66,7 +66,7 @@ Acest flux extrage datele actualizate din baza de date PostgreSQL, le formateaz�
 
 ---
 
-## 🚀 Cum să importezi acest proiect în Retool
+## 🚀 Cum să imporți acest proiect în Retool
 1. Creează un cont gratuit pe [Retool](https://retool.com/).
 2. Din panoul principal (Apps), apasă pe butonul **Create -> Import app**.
 3. Încarcă fișierul `Biblioteca_administrare.json` din acest repository.
