@@ -40,7 +40,7 @@ Accesul se face pe baza credențialelor din tabelul `utilizatori`.
 ### 2. Dashboard-ul Principal (Gestiune Date)
 Aici, administratorii și editorii pot efectua operații de tip CRUD (Create, Read, Update, Delete) folosind query-uri SQL parametrizate din spate. Interfața permite adăugarea, modificarea și ștergerea autorilor și a cărților.
 
-![Dashboard Principal](images/pagina2.PNG)
+![Dashboard Principal](images/pagina1.png)
 
 ### 3. Modulul de Rapoarte și Statistici
 O pagină dedicată generării de rapoarte vizuale. Include grafice interactive (Chart-uri) care afișează numărul de exemplare pe autor și evoluția titlurilor publicate pe ani. Datele pot fi exportate direct în formatele CSV și XLSX.
